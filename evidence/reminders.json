@@ -1,0 +1,22 @@
+{
+  "draft_looks_done": {
+    "scenario": "draft_looks_done",
+    "status": "draft",
+    "steps_done": 2,
+    "steps_total": 5,
+    "steps_left": 3,
+    "deadline_days_left": 5,
+    "reminder": "finalise before the deadline",
+    "recorded_at": "2026-12-15T01:35:57.534689+00:00"
+  },
+  "no_activity_draft": {
+    "scenario": "no_activity_draft",
+    "status": "draft",
+    "steps_done": 1,
+    "steps_total": 5,
+    "steps_left": 4,
+    "deadline_days_left": 5,
+    "reminder": "finalise before the deadline",
+    "recorded_at": "2026-12-15T01:36:14.052747+00:00"
+  }
+}
